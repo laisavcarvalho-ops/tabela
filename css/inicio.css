@@ -1,0 +1,13 @@
+table{
+    width: 800px;  /* largura */
+    border: solid #ce4257 3px; /*borda*/
+    margin: auto; /*margem*/
+    border-collapse: collapse; /*deixar visualmente mais bonito */
+    text-align: center;
+}
+td{
+    border: solid #ce4257 3px;
+    padding: 20px; /* espaçamento interno*/
+    color: white;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+}
